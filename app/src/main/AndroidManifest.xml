@@ -19,6 +19,9 @@
         </activity>
         <activity android:name=".IncomeDetailActivity" android:exported="false" />
         <activity android:name=".IncomeResultActivity" android:exported="false" />
+        <activity android:name=".AnnualActivity" android:exported="false" />
+        <activity android:name=".DeductionActivity" android:exported="false" />
+        <activity android:name=".DeductionDetailActivity" android:exported="false" />
     </application>
 
 </manifest>
