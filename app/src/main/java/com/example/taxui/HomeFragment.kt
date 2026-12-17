@@ -20,13 +20,23 @@ class HomeFragment : Fragment() {
         view.findViewById<View>(R.id.service_income).setOnClickListener {
             startActivity(Intent(requireContext(), IncomeDetailActivity::class.java))
         }
+        view.findViewById<View>(R.id.service_annual).setOnClickListener {
+            startActivity(Intent(requireContext(), AnnualActivity::class.java))
+        }
+        view.findViewById<View>(R.id.home_record_btn).setOnClickListener {
+            startActivity(Intent(requireContext(), AnnualActivity::class.java))
+        }
+        view.findViewById<View>(R.id.deduction_fill).setOnClickListener {
+            startActivity(Intent(requireContext(), DeductionActivity::class.java))
+        }
+        view.findViewById<View>(R.id.deduction_query).setOnClickListener {
+            startActivity(Intent(requireContext(), DeductionActivity::class.java))
+        }
 
         val placeholders = listOf(
             R.id.home_search to "搜索功能（纯UI演示）",
             R.id.home_scan to "扫一扫（纯UI演示）",
             R.id.home_notice to "公告详情（纯UI演示）",
-            R.id.home_record_btn to "查看申报记录（纯UI演示）",
-            R.id.service_annual to "综合所得年度汇算（纯UI演示）",
             R.id.service_record to "纳税记录开具（纯UI演示）",
             R.id.service_pension to "个人养老金扣除管理（纯UI演示）"
         )
