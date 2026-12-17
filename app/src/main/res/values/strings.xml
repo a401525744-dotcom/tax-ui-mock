@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">个税UI演示</string>
+
+    <string name="tab_home">首页</string>
+    <string name="tab_todo">待办</string>
+    <string name="tab_handle">办&amp;查</string>
+    <string name="tab_msg">消息</string>
+    <string name="tab_me">我的</string>
+
+    <string name="profile_name">刘志雄</string>
+    <string name="profile_id">纳税人识别号 510623199612290415</string>
+    <string name="profile_id_hidden">纳税人识别号 ******************</string>
+
+    <string name="home_search_hint">请输入想搜索的功能/服务</string>
+    <string name="home_notice">国家税务总局关于2025年度个人所得税综合所得汇算清缴的公告</string>
+
+    <string name="detail_title">收入纳税明细</string>
+    <string name="result_income_total">177955.71元</string>
+    <string name="result_tax_total">4165.83元</string>
+</resources>
